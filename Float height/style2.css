@@ -1,0 +1,65 @@
+.box {
+    float: left;
+    margin: 5px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.w1 {
+    width: 100px;
+    height: 100px;
+    background-color: #e74c3c;
+}
+
+.w2 {
+    width: 120px;
+    height: 120px;
+    background-color: #3498db;
+}
+
+.w3 {
+    width: 140px;
+    height: 90px;
+    background-color: #2ecc71;
+}
+
+.w4 {
+    width: 160px;
+    height: 110px;
+    background-color: #9b59b6;
+}
+
+.w5 {
+    width: 180px;
+    height: 130px;
+    background-color: #f1c40f;
+}
+
+.w6 {
+    width: 200px;
+    height: 100px;
+    background-color: #e67e22;
+}
+
+.w7 {
+    width: 220px;
+    height: 120px;
+    background-color: #1abc9c;
+}
+
+.w8 {
+    width: 240px;
+    height: 140px;
+    background-color: #34495e;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}

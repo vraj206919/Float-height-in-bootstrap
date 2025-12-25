@@ -1,0 +1,93 @@
+/* Common box style */
+.box {
+    float: left;
+    /* Float boxes side by side */
+    margin: 5px;
+    /* Space between boxes */
+    color: white;
+    text-align: center;
+    line-height: 100px;
+    /* Centers text vertically (adjust per height if needed) */
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Different widths and heights */
+.w1 {
+    width: 80px;
+    height: 80px;
+    background-color: #e74c3c;
+}
+
+.w2 {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+}
+
+.w3 {
+    width: 120px;
+    height: 120px;
+    background-color: #2ecc71;
+}
+
+.w4 {
+    width: 140px;
+    height: 80px;
+    background-color: #9b59b6;
+}
+
+.w5 {
+    width: 160px;
+    height: 100px;
+    background-color: #f1c40f;
+}
+
+.w6 {
+    width: 180px;
+    height: 120px;
+    background-color: #e67e22;
+}
+
+.w7 {
+    width: 200px;
+    height: 80px;
+    background-color: #1abc9c;
+}
+
+.w8 {
+    width: 220px;
+    height: 100px;
+    background-color: #34495e;
+}
+
+.w9 {
+    width: 240px;
+    height: 120px;
+    background-color: #c0392b;
+}
+
+.w10 {
+    width: 260px;
+    height: 80px;
+    background-color: #8e44ad;
+}
+
+.w11 {
+    width: 280px;
+    height: 100px;
+    background-color: #d35400;
+}
+
+.w12 {
+    width: 300px;
+    height: 120px;
+    background-color: #27ae60;
+}
+
+/* Clear float after all boxes */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
